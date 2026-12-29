@@ -1,4 +1,4 @@
-# MySQL-Module-Capstone-Project# E-Learning Platform Purchase Analysis using MySQL
+# MySQL-Module-Capstone-Project E-Learning Platform Purchase Analysis using MySQL
 
 ## Project Overview
 This project focuses on analyzing an E-Learning platform's course purchase data using MySQL. The objective is to understand learner purchasing behaviour, course popularity, revenue generation, and course category performance through SQL queries.
